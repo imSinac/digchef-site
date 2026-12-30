@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>آشپزخونه | دستیار هوشمند آشپزی</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍲</text></svg>">
+    <title>دیگ‌شف | دستیار هوشمند آشپزی</title>
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="apple-touch-icon" href="./favicon.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
-    <link rel="stylesheet" href="./style.css?v=1798613557">
+    <link rel="stylesheet" href="./style.css?v=1798621290">
 
-    <meta name="description" content="آشپزخونه صوتی؛ آموزش قدم به قدم و سخنگوی آشپزی ایرانی و فرنگی همراه با محاسبه هوشمند مواد لازم.">
+    <meta name="description" content="دیگ‌شف؛ آموزش قدم به قدم و سخنگوی آشپزی ایرانی و فرنگی همراه با محاسبه هوشمند مواد لازم.">
     <link rel="canonical" href="https://digchef.ir/">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "عدسی با اسفناج یونانی", "url": "https://digchef.ir/recipes/spinach-lentil-soup/"}, {"@type": "ListItem", "position": 2, "name": "دسر باقلوایی کدو حلوایی", "url": "https://digchef.ir/recipes/pumpkin-baklava-dessert/"}, {"@type": "ListItem", "position": 3, "name": "پنکیک موز و جو دوسر فوری بدون آرد", "url": "https://digchef.ir/recipes/flourless-banana-oat-pancake/"}, {"@type": "ListItem", "position": 4, "name": "شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای", "url": "https://digchef.ir/recipes/french-puff-pastry-cream-dessert/"}, {"@type": "ListItem", "position": 5, "name": "نان بولکی نوستالژیک دهه ۶۰", "url": "https://digchef.ir/recipes/nostalgic-60s-bulky-bread/"}, {"@type": "ListItem", "position": 6, "name": "نان شیرمال پنبه‌ای و خوشمزه", "url": "https://digchef.ir/recipes/soft-milk-bread/"}, {"@type": "ListItem", "position": 7, "name": "کباب کوفته سیخی با سیب‌زمینی در فر", "url": "https://digchef.ir/recipes/oven-baked-kofta-skewers-with-potatoes/"}, {"@type": "ListItem", "position": 8, "name": "املت عدس و سیب‌زمینی خوشمزه", "url": "https://digchef.ir/recipes/lentil-potato-omelette/"}, {"@type": "ListItem", "position": 9, "name": "نان چای زنجان", "url": "https://digchef.ir/recipes/zanjan-tea-bread/"}, {"@type": "ListItem", "position": 10, "name": "کیک لیمویی ژاپنی لطیف و پف‌دار", "url": "https://digchef.ir/recipes/japanese-lemon-cake/"}, {"@type": "ListItem", "position": 11, "name": "کیک یزدی خانگی بدون نیاز به جوش شیرین", "url": "https://digchef.ir/recipes/homemade-yazdi-cake/"}]}</script>
 </head>
@@ -21,11 +23,9 @@
             <header class="top-navbar">
                 <div class="brand-title">
                     <div class="brand-logo-box">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v4a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-4H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4z"/>
-                        </svg>
+                        <img src="./logo.png" alt="لوگوی دیگ‌شف" class="brand-logo-img">
                     </div>
-                    <span>آشپزخونه صوتی</span>
+                    <span>دیگـشِفــ</span>
                 </div>
 
                 <div class="nav-actions">
@@ -79,16 +79,21 @@
         <!-- VIEW 2: RECIPE DETAIL VIEW -->
         <div id="detailView" class="view-page detail-view-wrapper hidden">
             <header class="top-navbar">
-                <button type="button" id="backToHomeBtn" class="back-nav-btn">
-                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;">
-                        <polyline points="9 18 15 12 9 6"/>
-                    </svg>
-                    <span>صفحه اصلی</span>
+                <button type="button" id="backToHomeBtn" class="brand-title brand-home-btn" aria-label="بازگشت به صفحه اصلی" title="صفحه اصلی">
+                    <div class="brand-logo-box">
+                        <img src="./logo.png" alt="لوگوی دیگ‌شف" class="brand-logo-img">
+                    </div>
+                    <span>دیگـشِفــ</span>
                 </button>
 
                 <div class="nav-actions">
-                    <button type="button" id="wakeLockBtn" class="wake-lock-btn">
+                    <button type="button" id="wakeLockBtn" class="wake-lock-btn" aria-label="روشن ماندن صفحه" title="روشن ماندن صفحه">
                         <span class="wake-dot"></span>
+                        <svg class="wake-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
                         <span id="wakeLockText">روشن ماندن صفحه</span>
                     </button>
 
@@ -142,9 +147,18 @@
                 <div class="servings-bar">
                     <span class="servings-label">تعداد نفرات:</span>
                     <div class="servings-controls">
-                        <button type="button" id="decreaseServingsBtn" class="qty-btn" aria-label="کاهش نفرات">−</button>
+                        <button type="button" id="decreaseServingsBtn" class="qty-btn" aria-label="کاهش نفرات">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                            </svg>
+                        </button>
                         <span id="servingsDisplay" class="servings-count">۴ نفر</span>
-                        <button type="button" id="increaseServingsBtn" class="qty-btn" aria-label="افزایش نفرات">+</button>
+                        <button type="button" id="increaseServingsBtn" class="qty-btn" aria-label="افزایش نفرات">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="12" y1="5" x2="12" y2="19"/>
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                            </svg>
+                        </button>
                     </div>
                 </div>
 
@@ -279,7 +293,7 @@
 
     </div>
 
-    <script src="./data.js?v=1798613557"></script>
-    <script src="./app.js?v=1798613557" defer></script>
+    <script src="./data.js?v=1798621290"></script>
+    <script src="./app.js?v=1798621290" defer></script>
 </body>
 </html>
