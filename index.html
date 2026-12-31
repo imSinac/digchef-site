@@ -2,315 +2,1220 @@
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>دیگ‌شف | دستیار هوشمند آشپزی</title>
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/favicon.png">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
-    <link rel="stylesheet" href="./style.css?v=16b28c91df">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Variable-font-face.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Variable-font-face.css"></noscript>
+    <script>
+        try {
+            var t = localStorage.getItem('recipe_theme');
+            if (t === 'dark' || t === 'afternoon') {
+                document.documentElement.setAttribute('data-theme', t);
+            }
+        } catch (e) {}
+    </script>
+    <style>@view-transition{navigation:auto}:root{--bg-main:#FAF7F2;--bg-surface:#FFFFFF;--bg-subtle:#F3EFE6;--text-primary:#1C1917;--text-secondary:#57534E;--text-muted:#A8A29E;--accent:#C2410C;--accent-hover:#9A3412;--accent-soft:#FFEDD5;--border-color:#E7E5E4;--success:#16A34A;--danger:#EF4444;--shadow-sm:0 2px 8px rgba(28,25,23,0.05);--shadow-md:0 8px 24px rgba(28,25,23,0.08);--pattern-dot:rgba(45,36,24,0.075);--pattern-hatch:rgba(194,65,12,0.1);--radius-sm:10px;--radius-md:14px;--radius-lg:20px;--radius-full:9999px;--transition:0.25s cubic-bezier(0.4,0,0.2,1)}[data-theme="afternoon"]{--bg-main:#F4EEE2;--bg-surface:#FBF7EE;--bg-subtle:#ECE4D3;--text-primary:#1C1917;--text-secondary:#5C544B;--text-muted:#9E9384;--accent:#C2410C;--accent-hover:#9A3412;--accent-soft:#FFEDD5;--border-color:#DDD4C2;--success:#16A34A;--danger:#EF4444;--shadow-sm:0 2px 8px rgba(45,36,24,0.06);--shadow-md:0 8px 24px rgba(45,36,24,0.1);--pattern-dot:rgba(65,48,28,0.095);--pattern-hatch:rgba(194,65,12,0.12)}[data-theme="dark"]{--bg-main:#2B241C;--bg-surface:#362D23;--bg-subtle:#42372B;--text-primary:#F5ECE0;--text-secondary:#C6B6A1;--text-muted:#8F7F6C;--accent:#F07124;--accent-hover:#FF8538;--accent-soft:rgba(240,113,36,0.2);--border-color:#524638;--success:#3DB25D;--danger:#F05252;--shadow-sm:0 2px 8px rgba(0,0,0,0.24);--shadow-md:0 8px 24px rgba(0,0,0,0.36);--pattern-dot:rgba(245,236,224,0.055);--pattern-hatch:rgba(240,113,36,0.13)}*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}body{font-family:'Vazirmatn',sans-serif;background-color:#E5E0D8;background-image:radial-gradient(var(--pattern-dot) 1.15px,transparent 1.15px);background-size:10px 10px;color:var(--text-primary);line-height:1.6;display:flex;justify-content:center;min-height:100vh;overflow-x:hidden}[data-theme="afternoon"] body{background-color:#E0D7C6}[data-theme="dark"] body{background-color:#1F1A14}.app-container{width:100%;max-width:480px;background-color:var(--bg-main);min-height:100vh;position:relative;box-shadow:0 0 40px rgba(0,0,0,0.12);transition:background-color var(--transition),color var(--transition);overflow-x:hidden}button,input{font-family:inherit;border:none;background:none;color:inherit}button{cursor:pointer}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.hidden{display:none!important}.view-page{animation:fadeView 0.22s ease}@keyframes fadeView{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}.top-navbar{position:sticky;top:0;z-index:30;background-color:var(--bg-main);border-bottom:1px solid var(--border-color);padding:7px 16px;display:flex;align-items:center;justify-content:space-between;transition:background-color var(--transition),border-color var(--transition)}.brand-title{font-size:1.5rem;font-weight:800;color:var(--accent);display:flex;align-items:center;gap:8px}.brand-home-btn{padding:0;text-decoration:none;transition:opacity 0.15s ease,transform 0.15s ease}.brand-home-btn:active{opacity:0.8;transform:scale(0.97)}.brand-logo-box{width:50px;height:50px;display:flex;align-items:center;justify-content:center;flex-shrink:0}.brand-logo-img{width:100%;height:100%;object-fit:contain;display:block}.nav-actions{display:flex;align-items:center;gap:8px}.icon-btn{width:40px;height:40px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;color:var(--text-primary);position:relative;transition:all var(--transition)}.icon-btn:active{transform:scale(0.92)}.icon-btn.active-filter{background-color:var(--accent-soft);border-color:var(--accent);color:var(--accent)}.bookmark-count-badge{position:absolute;top:-3px;left:-3px;background-color:var(--accent);color:#FFFFFF;font-size:0.68rem;font-weight:800;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}.back-nav-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);font-size:0.85rem;font-weight:700;color:var(--text-primary);transition:transform 0.15s ease}.back-nav-btn:active{transform:scale(0.95)}.wake-lock-btn{display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);font-size:0.75rem;font-weight:600;color:var(--text-secondary);transition:all var(--transition)}.wake-lock-btn.active{background-color:var(--accent-soft);border-color:var(--accent);color:var(--accent)}.wake-dot{width:8px;height:8px;border-radius:50%;background-color:var(--text-muted);transition:background-color var(--transition)}.wake-lock-btn.active .wake-dot{background-color:var(--accent);box-shadow:0 0 8px var(--accent)}.wake-icon{display:none;width:18px;height:18px}@media (max-width:400px){.wake-lock-btn{width:40px;height:40px;padding:0;justify-content:center;position:relative}.wake-lock-btn .wake-icon{display:block}.wake-lock-btn #wakeLockText{display:none}.wake-lock-btn .wake-dot{position:absolute;top:6px;right:6px;width:7px;height:7px}}.home-view-wrapper{padding-bottom:36px}.search-section{padding:14px 16px 8px}.search-box{position:relative;display:flex;align-items:center;background-color:var(--bg-surface);border:1.5px solid var(--border-color);border-radius:var(--radius-md);padding:4px 12px;box-shadow:var(--shadow-sm);transition:border-color var(--transition)}.search-box:focus-within{border-color:var(--accent)}.search-icon{color:var(--text-muted);width:20px;height:20px;margin-left:8px}.search-input{width:100%;padding:9px 0;font-size:0.92rem;color:var(--text-primary);outline:none}.search-input::placeholder{color:var(--text-muted)}.clear-search-btn{width:26px;height:26px;border-radius:50%;background-color:var(--bg-subtle);color:var(--text-secondary);display:flex;align-items:center;justify-content:center}.categories-scroll{display:flex;gap:8px;overflow-x:auto;padding:8px 16px 12px;scrollbar-width:none;-ms-overflow-style:none;cursor:grab;user-select:none;-webkit-user-select:none}.categories-scroll.dragging{cursor:grabbing}.categories-scroll::-webkit-scrollbar{display:none}.category-pill{white-space:nowrap;padding:7px 16px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);font-size:0.84rem;font-weight:600;color:var(--text-secondary);transition:all 0.2s ease}.category-pill.active{background-color:var(--accent);border-color:var(--accent);color:#FFFFFF;box-shadow:0 4px 12px rgba(234,88,12,0.28)}.featured-section{padding:6px 16px 16px}.featured-slider-wrapper{position:relative;width:100%}.featured-slider-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:var(--radius-lg);cursor:grab;user-select:none;-webkit-user-select:none}.featured-slider-track:active{cursor:grabbing}.featured-slider-track::-webkit-scrollbar{display:none}.featured-slider-track .featured-card{flex:0 0 100%;min-width:100%;width:100%;scroll-snap-align:start;scroll-snap-stop:always}.featured-slider-dots{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:10px}.slider-dot{width:8px;height:8px;border-radius:50%;background-color:var(--border-color);transition:all 0.25s ease;cursor:pointer}.slider-dot.active{width:22px;border-radius:10px;background-color:var(--accent)}.featured-card{position:relative;border-radius:var(--radius-lg);overflow:hidden;height:215px;box-shadow:var(--shadow-md);cursor:pointer;background-color:var(--bg-subtle)}.featured-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.35s ease}.featured-card:active .featured-img{transform:scale(1.03)}.featured-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(15,14,13,0.9) 12%,rgba(15,14,13,0.25) 65%,rgba(15,14,13,0.1));display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px;color:#FFFFFF}.featured-gradient::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,237,213,0.16) 1.25px,transparent 1.25px),repeating-linear-gradient( -45deg,rgba(255,237,213,0.06) 0px,rgba(255,237,213,0.06) 2px,transparent 2px,transparent 7px );background-size:8px 8px,auto;-webkit-mask-image:radial-gradient(circle at 0% 100%,rgba(0,0,0,0.95) 0%,rgba(0,0,0,0.45) 36%,transparent 64%);mask-image:radial-gradient(circle at 0% 100%,rgba(0,0,0,0.95) 0%,rgba(0,0,0,0.45) 36%,transparent 64%)}.featured-top-badges,.featured-info{position:relative;z-index:1}.featured-top-badges{display:flex;align-items:center;justify-content:space-between}.chef-badge{background-color:var(--accent);color:#FFFFFF;font-size:0.75rem;font-weight:800;padding:4px 11px;border-radius:var(--radius-full);display:inline-flex;align-items:center;gap:5px;box-shadow:0 2px 8px rgba(0,0,0,0.25)}.audio-tag-pill{background-color:rgba(255,255,255,0.2);backdrop-filter:blur(6px);color:#FFFFFF;font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:var(--radius-full);display:inline-flex;align-items:center;gap:5px}.featured-info h2{font-size:1.22rem;font-weight:800;margin-bottom:4px}.featured-meta{display:flex;align-items:center;gap:12px;font-size:0.78rem;color:rgba(255,255,255,0.88);font-weight:500}.recipes-list-section{padding:4px 16px}.list-header-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.list-count-text{font-size:0.8rem;color:var(--text-secondary);font-weight:600}.recipe-cards-grid{display:flex;flex-direction:column;gap:14px}.home-recipe-card{position:relative;background-color:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform 0.18s ease,box-shadow 0.18s ease}.card-thumb-link{display:block;text-decoration:none;color:inherit}.card-title-link{color:inherit;text-decoration:none}.card-title-link:hover{color:var(--accent)}.card-seo-link{color:var(--accent);font-weight:800;text-decoration:none}.home-recipe-card:active{transform:scale(0.985)}.card-thumb-wrapper{position:relative;width:100%;aspect-ratio:16 / 9;background-color:var(--bg-subtle);overflow:hidden}.card-thumb-img{width:100%;height:100%;object-fit:cover;display:block}.card-bookmark-btn{position:absolute;top:10px;left:10px;width:36px;height:36px;border-radius:50%;background-color:rgba(255,255,255,0.9);color:#1C1917;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.15);z-index:2;transition:transform 0.15s ease}.card-bookmark-btn:active{transform:scale(0.85)}.card-bookmark-btn.saved{color:var(--danger)}.card-bookmark-btn.saved svg{fill:var(--danger)}.card-audio-badge{position:absolute;bottom:10px;right:10px;background-color:rgba(28,25,23,0.78);backdrop-filter:blur(4px);color:#FFFFFF;padding:4px 10px;border-radius:var(--radius-full);font-size:0.72rem;font-weight:700;display:inline-flex;align-items:center;gap:5px}.card-category-badge{position:absolute;top:10px;right:10px;background-color:var(--bg-surface);color:var(--accent);padding:3px 10px;border-radius:var(--radius-full);font-size:0.74rem;font-weight:800;box-shadow:var(--shadow-sm)}.card-body{padding:13px 15px 15px}.card-title{font-size:1.06rem;font-weight:800;margin-bottom:4px;color:var(--text-primary)}.card-subtitle{font-size:0.82rem;color:var(--text-secondary);margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}.card-footer-meta{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border-color);font-size:0.78rem;color:var(--text-secondary);font-weight:600}.card-meta-group{display:flex;align-items:center;gap:12px}.meta-pill-inline{display:inline-flex;align-items:center;gap:4px}.meta-pill-inline svg{width:15px;height:15px;color:var(--accent)}.empty-state-box{text-align:center;padding:40px 20px;background-color:var(--bg-surface);border:1px dashed var(--border-color);border-radius:var(--radius-lg);margin-top:8px}.empty-state-box svg{width:44px;height:44px;color:var(--text-muted);margin-bottom:10px}.empty-state-title{font-size:1rem;font-weight:800;margin-bottom:4px}.empty-state-sub{font-size:0.84rem;color:var(--text-secondary);margin-bottom:14px}.reset-filter-btn{background-color:var(--accent-soft);color:var(--accent);font-size:0.82rem;font-weight:700;padding:8px 16px;border-radius:var(--radius-full)}.detail-view-wrapper{padding-bottom:96px}.hero-section{padding:16px}.dish-image-wrapper{width:100%;aspect-ratio:16 / 9;border-radius:var(--radius-lg);overflow:hidden;position:relative;box-shadow:var(--shadow-sm);background-color:var(--bg-subtle);margin-bottom:16px}.dish-image{width:100%;height:100%;object-fit:cover;display:block}.difficulty-badge{position:absolute;top:12px;right:12px;background-color:var(--bg-surface);color:var(--text-primary);padding:4px 12px;border-radius:var(--radius-full);font-size:0.78rem;font-weight:700;box-shadow:var(--shadow-sm)}.detail-bookmark-fab{position:absolute;top:12px;left:12px;width:40px;height:40px;border-radius:50%;background-color:rgba(255,255,255,0.92);color:#1C1917;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-sm)}.detail-bookmark-fab.saved{color:var(--danger)}.detail-bookmark-fab.saved svg{fill:var(--danger)}.recipe-title{font-size:1.4rem;font-weight:800;line-height:1.35;margin-bottom:6px}.recipe-subtitle{font-size:0.88rem;color:var(--text-secondary);margin-bottom:16px}.meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background-color:var(--bg-surface);padding:12px 8px;border-radius:var(--radius-md);border:1px solid var(--border-color);box-shadow:var(--shadow-sm)}.meta-item{display:flex;flex-direction:column;align-items:center;text-align:center;border-left:1px solid var(--border-color)}.meta-item:last-child{border-left:none}.meta-label{font-size:0.74rem;color:var(--text-secondary);margin-bottom:2px}.meta-value{font-size:0.9rem;font-weight:700;color:var(--accent)}.content-section{padding:8px 16px 20px}.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.section-title{font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px}.section-title::before{content:"";display:inline-block;width:6px;height:20px;background-color:var(--accent);border-radius:4px}.servings-bar{background-color:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;box-shadow:var(--shadow-sm)}.servings-label{font-size:0.9rem;font-weight:600}.servings-controls{display:flex;align-items:center;gap:12px;direction:ltr;background-color:var(--bg-subtle);padding:4px;border-radius:14px;border:1px solid var(--border-color)}.qty-btn{width:38px;height:38px;border-radius:11px;background-color:var(--accent);color:#FFFFFF;font-size:1.45rem;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(234,88,12,0.28);transition:background-color 0.15s ease,transform 0.15s ease,box-shadow 0.15s ease}.qty-btn svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.75;display:block}.qty-btn:hover{background-color:var(--accent-hover);transform:translateY(-1px);box-shadow:0 5px 14px rgba(234,88,12,0.35)}.qty-btn:active{transform:scale(0.92)}.servings-count{font-size:1rem;font-weight:800;min-width:52px;text-align:center;direction:rtl}.ingredients-card{background-color:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm)}.ingredient-row{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-bottom:1px solid var(--border-color);cursor:pointer;user-select:none;transition:background-color 0.15s ease}.ingredient-row:last-child{border-bottom:none}.ingredient-row:active{background-color:var(--bg-subtle)}.ing-right{display:flex;align-items:center;gap:12px}.custom-checkbox{width:22px;height:22px;border-radius:6px;border:2px solid var(--text-muted);display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;flex-shrink:0}.custom-checkbox svg{width:14px;height:14px;stroke:#FFFFFF;stroke-width:3;opacity:0;transform:scale(0.5);transition:all 0.2s ease}.ingredient-row.checked .custom-checkbox{background-color:var(--success);border-color:var(--success)}.ingredient-row.checked .custom-checkbox svg{opacity:1;transform:scale(1)}.ing-name{font-size:0.94rem;font-weight:500;transition:color 0.2s ease}.ing-amount{font-size:0.88rem;font-weight:700;color:var(--accent);transition:opacity 0.2s ease}.ingredient-row.checked .ing-name{text-decoration:line-through;color:var(--text-muted)}.ingredient-row.checked .ing-amount{opacity:0.45}.steps-list{display:flex;flex-direction:column;gap:12px}.step-card{background-color:var(--bg-surface);border:1px solid var(--border-color);border-radius:var(--radius-md);padding:16px;box-shadow:var(--shadow-sm);transition:border-color var(--transition),box-shadow var(--transition)}.step-card.active-audio{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}.step-card-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.step-title-group{display:inline-flex;align-items:center;gap:10px;min-width:0}.step-num-circle{width:30px;height:30px;border-radius:50%;background-color:var(--accent);color:#FFFFFF;font-size:0.98rem;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(234,88,12,0.25)}.step-title-text{font-size:0.92rem;font-weight:800;color:var(--accent);line-height:1.4}.step-badge{display:inline-flex;align-items:center;gap:6px;font-size:0.84rem;font-weight:800;color:var(--accent);background-color:var(--accent-soft);padding:4px 12px;border-radius:var(--radius-full)}.step-inline-audio-btn{display:inline-flex;align-items:center;justify-content:center;padding:6px;border-radius:var(--radius-full);background:none;color:var(--text-secondary);transition:color 0.2s ease,transform 0.15s ease}.step-inline-audio-btn:hover{color:var(--accent)}.step-inline-audio-btn:active{transform:scale(0.9)}.step-inline-audio-btn.playing{background:none;color:var(--accent)}.step-text{font-size:0.96rem;line-height:1.8;color:var(--text-primary)}.bottom-cta-bar{position:fixed;bottom:0;width:100%;max-width:480px;padding:12px 16px 16px;background:linear-gradient(to top,var(--bg-main) 80%,rgba(250,247,242,0));z-index:25}[data-theme="afternoon"] .bottom-cta-bar{background:linear-gradient(to top,var(--bg-main) 80%,rgba(244,238,226,0))}[data-theme="dark"] .bottom-cta-bar{background:linear-gradient(to top,var(--bg-main) 80%,rgba(43,36,28,0))}.start-cook-btn{position:relative;width:100%;background:linear-gradient(225deg,#9A3412 0%,#C2410C 100%);color:#FFFFFF;padding:9px 12px 9px 16px;border-radius:var(--radius-full);font-size:1rem;font-weight:800;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 22px rgba(234,88,12,0.34),inset 0 1px 0 rgba(255,255,255,0.25);transition:transform 0.15s ease,box-shadow 0.2s ease,filter 0.2s ease}.start-cook-btn::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background-image:radial-gradient(rgba(124,45,18,0.26) 1.3px,transparent 1.3px),repeating-linear-gradient( -45deg,rgba(255,255,255,0.1) 0px,rgba(255,255,255,0.1) 2px,transparent 2px,transparent 7px );background-size:7px 7px,auto;-webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,0.95) 0%,rgba(0,0,0,0.45) 38%,transparent 70%);mask-image:linear-gradient(100deg,rgba(0,0,0,0.95) 0%,rgba(0,0,0,0.45) 38%,transparent 70%)}.start-cook-btn:hover{filter:brightness(1.04);box-shadow:0 10px 26px rgba(234,88,12,0.4),inset 0 1px 0 rgba(255,255,255,0.3)}.start-cook-btn:active{transform:scale(0.98)}.start-cook-main{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px}.start-cook-icon{position:relative;width:38px;height:38px;border-radius:50%;background-color:rgba(255,255,255,0.2);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.start-cook-icon::before,.start-cook-icon::after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(255,255,255,0.55);pointer-events:none;animation:cookPulseWave 2.2s ease-out infinite}.start-cook-icon::after{animation-delay:1.1s}@keyframes cookPulseWave{0%{transform:scale(1);opacity:0.7}100%{transform:scale(1.62);opacity:0}}@media (prefers-reduced-motion:reduce){.start-cook-icon::before,.start-cook-icon::after{animation:none;opacity:0}}.start-cook-icon svg{width:20px;height:20px}.start-cook-badge{position:relative;z-index:1;margin-left:96px;font-size:0.78rem;font-weight:700;padding:5px 12px;border-radius:var(--radius-full);background-color:rgba(255,255,255,0.18);color:#FFFFFF;white-space:nowrap}.start-cook-badge:empty{display:none}.start-cook-chef{position:absolute;bottom:0;left:10px;height:112px;width:auto;pointer-events:none;z-index:2;filter:drop-shadow(0 3px 6px rgba(0,0,0,0.22));user-select:none}@media (max-width:400px){.start-cook-chef{height:98px;left:8px}.start-cook-badge{margin-left:82px;font-size:0.72rem;padding:4px 10px}}.cook-mode-overlay{position:fixed;top:0;width:100%;max-width:480px;height:100dvh;background-color:var(--bg-main);background-image:radial-gradient( circle at 50% 45%,rgba(255,252,246,0.28) 0%,transparent 52%,rgba(45,34,22,0.08) 100% );z-index:100;display:flex;flex-direction:column;justify-content:space-between;opacity:0;pointer-events:none;transform:translateY(20px);overflow:hidden;transition:opacity 0.28s ease,transform 0.28s ease,background-color var(--transition)}[data-theme="dark"] .cook-mode-overlay{background-image:radial-gradient( circle at 50% 45%,rgba(245,236,224,0.06) 0%,transparent 50%,rgba(0,0,0,0.34) 100% )}.cook-mode-overlay::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(var(--pattern-dot) 1.35px,transparent 1.35px);background-size:10px 10px;opacity:0.9;z-index:0}.cook-mode-overlay.open{opacity:1;pointer-events:auto;transform:translateY(0)}.cook-top-bar{position:relative;z-index:1;padding:14px 16px 8px;background-color:transparent}.story-segments{display:flex;gap:6px;margin-bottom:14px;direction:ltr}.story-segment{flex:1;height:5px;background-color:var(--border-color);border-radius:var(--radius-full);overflow:hidden;cursor:pointer}.story-segment-fill{height:100%;width:0%;background-color:var(--accent);border-radius:var(--radius-full);transition:width 0.25s ease}.story-segment.completed .story-segment-fill,.story-segment.current .story-segment-fill{width:100%}.cook-header-controls{display:flex;align-items:center;justify-content:space-between}.cook-header-right{display:flex;align-items:center;gap:8px}.close-cook-btn{width:38px;height:38px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;color:var(--text-primary)}.peek-ingredients-btn{display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:var(--radius-full);background-color:var(--bg-surface);border:1px solid var(--border-color);font-size:0.8rem;font-weight:700;color:var(--text-primary);box-shadow:var(--shadow-sm)}.cook-step-counter{font-size:0.9rem;font-weight:800;color:var(--accent)}.cook-card-stage{flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 20px;position:relative;z-index:1;overflow:hidden;user-select:none}.cook-step-card{position:relative;z-index:1;background-color:var(--bg-surface);border:2px solid var(--border-color);border-radius:24px;padding:26px 22px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow-md);transition:transform 0.25s ease,opacity 0.25s ease,background-color var(--transition)}.cook-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.cook-card-title{font-size:1rem;font-weight:800;color:var(--accent);line-height:1.4}.cook-instruction-text{font-size:1.28rem;font-weight:600;line-height:1.85;color:var(--text-primary);margin:auto 0}.swipe-hint-bar{margin-top:22px;padding-top:14px;border-top:1px dashed var(--border-color);display:flex;align-items:center;justify-content:space-between;font-size:0.78rem;color:var(--text-secondary);direction:ltr}.nav-step-inline-btn{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--text-primary);padding:4px 8px;border-radius:8px}.nav-step-inline-btn:disabled{opacity:0.3;pointer-events:none}.cook-audio-player{position:relative;z-index:1;background-color:var(--bg-surface);border-top:1px solid var(--border-color);padding:16px 20px 24px;border-radius:24px 24px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,0.06)}.player-status-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-size:0.8rem;color:var(--text-secondary);font-weight:600}.time-display{font-variant-numeric:tabular-nums;direction:ltr}.scrubber-container{width:100%;margin-bottom:16px;display:flex;align-items:center}.audio-scrubber{-webkit-appearance:none;appearance:none;width:100%;height:6px;background:var(--bg-subtle);border-radius:var(--radius-full);outline:none;cursor:pointer;direction:ltr}.audio-scrubber::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:var(--accent);cursor:pointer;box-shadow:0 2px 6px rgba(234,88,12,0.4)}.player-controls-row{display:flex;align-items:center;justify-content:space-around;direction:ltr}.player-nav-btn{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--text-primary);font-size:0.75rem;font-weight:700;padding:8px 14px;border-radius:var(--radius-md);transition:background-color 0.15s ease,opacity 0.15s ease}.player-nav-btn:active{background-color:var(--bg-subtle)}.player-nav-btn:disabled{opacity:0.35;pointer-events:none}.player-main-play-btn{width:64px;height:64px;border-radius:50%;background-color:var(--accent);color:#FFFFFF;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(234,88,12,0.4);transition:transform 0.15s ease}.player-main-play-btn:active{transform:scale(0.92)}.player-main-play-btn svg{width:28px;height:28px;fill:currentColor}.ingredients-drawer-backdrop{position:fixed;inset:0;background-color:rgba(0,0,0,0.5);z-index:120;opacity:0;pointer-events:none;transition:opacity 0.25s ease;display:flex;justify-content:center;align-items:flex-end}.ingredients-drawer-backdrop.open{opacity:1;pointer-events:auto}.ingredients-drawer{width:100%;max-width:480px;max-height:75vh;background-color:var(--bg-surface);border-radius:24px 24px 0 0;padding:20px 16px 28px;overflow-y:auto;transform:translateY(100%);transition:transform 0.3s cubic-bezier(0.4,0,0.2,1)}.ingredients-drawer-backdrop.open .ingredients-drawer{transform:translateY(0)}.drawer-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border-color)}.drawer-title{font-size:1.02rem;font-weight:800}.site-toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,14px);background-color:var(--text-primary);color:var(--bg-main);font-size:0.85rem;font-weight:700;padding:10px 18px;border-radius:var(--radius-full);box-shadow:0 10px 28px rgba(0,0,0,0.28);z-index:300;opacity:0;pointer-events:none;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis;cursor:pointer;transition:opacity 0.22s ease,transform 0.22s ease}.site-toast.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}</style>
 
     <meta name="description" content="دیگ‌شف؛ آموزش قدم به قدم و سخنگوی آشپزی ایرانی و فرنگی همراه با محاسبه هوشمند مواد لازم.">
     <link rel="canonical" href="https://digchef.ir/">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "پنکیک موز و جو دوسر بدون آرد", "url": "https://digchef.ir/recipes/banana-oat-egg-pancake/"}, {"@type": "ListItem", "position": 2, "name": "حبه کدوحلوایی بدون شکر", "url": "https://digchef.ir/recipes/sugar-free-pumpkin-cubes/"}, {"@type": "ListItem", "position": 3, "name": "پیراشکی خانگی بدون فِر", "url": "https://digchef.ir/recipes/homemade-no-oven-pirozhki/"}, {"@type": "ListItem", "position": 4, "name": "سیب زمینی پنیری پخته شده در شیر", "url": "https://digchef.ir/recipes/milk-boiled-cheesy-potato-patties/"}, {"@type": "ListItem", "position": 5, "name": "نان روغنی بدون فِر (نان تابه‌ای)", "url": "https://digchef.ir/recipes/no-oven-oil-pan-bread/"}, {"@type": "ListItem", "position": 6, "name": "شیرینی نخودچی رژیمی با ارده و شیره انگور", "url": "https://digchef.ir/recipes/healthy-chickpea-tahini-snack/"}, {"@type": "ListItem", "position": 7, "name": "رشته پلو با مرغ، کشمش و زرشک", "url": "https://digchef.ir/recipes/reshteh-polo-with-chicken/"}, {"@type": "ListItem", "position": 8, "name": "نان رولی با کرم وانیلی و نارگیل", "url": "https://digchef.ir/recipes/vanilla-cream-coconut-rolls/"}, {"@type": "ListItem", "position": 9, "name": "نان شیرمال فوق پنبه‌ای", "url": "https://digchef.ir/recipes/ultra-fluffy-shirmal-bread/"}, {"@type": "ListItem", "position": 10, "name": "اشترودل پیتزایی", "url": "https://digchef.ir/recipes/pizza-strudel/"}, {"@type": "ListItem", "position": 11, "name": "کلوچه خرمایی به روش کارگاه‌های قنادی", "url": "https://digchef.ir/recipes/bakery-style-date-kolucheh/"}, {"@type": "ListItem", "position": 12, "name": "شیرینی زنجبیلی ساده و سریع", "url": "https://digchef.ir/recipes/simple-quick-ginger-pastry/"}, {"@type": "ListItem", "position": 13, "name": "عدسی با اسفناج یونانی", "url": "https://digchef.ir/recipes/spinach-lentil-soup/"}, {"@type": "ListItem", "position": 14, "name": "دسر باقلوایی کدو حلوایی", "url": "https://digchef.ir/recipes/pumpkin-baklava-dessert/"}, {"@type": "ListItem", "position": 15, "name": "پنکیک موز و جو دوسر فوری بدون آرد", "url": "https://digchef.ir/recipes/flourless-banana-oat-pancake/"}, {"@type": "ListItem", "position": 16, "name": "شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای", "url": "https://digchef.ir/recipes/french-puff-pastry-cream-dessert/"}, {"@type": "ListItem", "position": 17, "name": "نان بولکی نوستالژیک دهه ۶۰", "url": "https://digchef.ir/recipes/nostalgic-60s-bulky-bread/"}, {"@type": "ListItem", "position": 18, "name": "نان شیرمال پنبه‌ای و خوشمزه", "url": "https://digchef.ir/recipes/soft-milk-bread/"}, {"@type": "ListItem", "position": 19, "name": "کباب کوفته سیخی با سیب‌زمینی در فر", "url": "https://digchef.ir/recipes/oven-baked-kofta-skewers-with-potatoes/"}, {"@type": "ListItem", "position": 20, "name": "املت عدس و سیب‌زمینی خوشمزه", "url": "https://digchef.ir/recipes/lentil-potato-omelette/"}, {"@type": "ListItem", "position": 21, "name": "نان چای زنجان", "url": "https://digchef.ir/recipes/zanjan-tea-bread/"}, {"@type": "ListItem", "position": 22, "name": "کیک لیمویی ژاپنی لطیف و پف‌دار", "url": "https://digchef.ir/recipes/japanese-lemon-cake/"}, {"@type": "ListItem", "position": 23, "name": "کیک یزدی خانگی بدون نیاز به جوش شیرین", "url": "https://digchef.ir/recipes/homemade-yazdi-cake/"}]}</script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWGMSPNM8J"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-CWGMSPNM8J');
+      (function(){
+        var loaded = false;
+        function loadGA(){
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-CWGMSPNM8J';
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', 'G-CWGMSPNM8J');
+        }
+        window.addEventListener('load', function(){ setTimeout(loadGA, 2500); }, { once: true });
+        ['pointerdown', 'keydown', 'scroll'].forEach(function(ev){
+          window.addEventListener(ev, loadGA, { once: true, passive: true });
+        });
+      })();
     </script>
 </head>
 <body>
 
     <div class="app-container">
-
-        <!-- VIEW 1: HOME VIEW -->
-        <div id="homeView" class="view-page home-view-wrapper">
+        <div id="homeView" class="view-page home-view-wrapper" data-page="home">
             <header class="top-navbar">
-                <div class="brand-title">
+                <a href="./" class="brand-title brand-home-btn" aria-label="دیگ‌شف - صفحه اصلی">
                     <div class="brand-logo-box">
-                        <img src="./logo.webp" alt="لوگوی دیگ‌شف" class="brand-logo-img">
+                        <img src="./logo.webp" alt="لوگوی دیگ‌شف" class="brand-logo-img" width="50" height="50">
                     </div>
                     <span>دیگـشِفــ</span>
-                </div>
+                </a>
 
                 <div class="nav-actions">
                     <button type="button" id="bookmarksFilterBtn" class="icon-btn" aria-label="علاقه‌مندی‌ها">
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
                         </svg>
                         <span id="bookmarkCountBadge" class="bookmark-count-badge hidden">۰</span>
                     </button>
 
                     <button type="button" id="homeThemeToggleBtn" class="icon-btn" aria-label="تغییر تم">
-                        <svg class="theme-icon-svg" viewBox="0 0 24 24">
+                        <svg class="theme-icon-svg" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
                         </svg>
                     </button>
                 </div>
             </header>
 
-            <div class="search-section">
-                <div class="search-box">
-                    <svg class="search-icon" viewBox="0 0 24 24">
-                        <circle cx="11" cy="11" r="8"/>
-                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-                    </svg>
-                    <input type="text" id="searchInput" class="search-input" placeholder="جستجوی نام غذا یا مواد اولیه (مثلاً: مرغ، قارچ)...">
-                    <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="پاک کردن جستجو">
-                        <svg viewBox="0 0 24 24" style="width:15px;height:15px;">
-                            <line x1="18" y1="6" x2="6" y2="18"/>
-                            <line x1="6" y1="6" x2="18" y2="18"/>
+            <main>
+                <div class="search-section">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
                         </svg>
-                    </button>
-                </div>
-            </div>
-
-            <div id="categoryPillsContainer" class="categories-scroll"></div>
-
-            <section id="featuredSection" class="featured-section">
-                <div id="featuredCardContainer"></div>
-            </section>
-
-            <section class="recipes-list-section">
-                <div class="list-header-row">
-                    <h2 id="listSectionTitle" class="section-title">همه دستور پخت‌ها</h2>
-                    <span id="recipesCountLabel" class="list-count-text">۰ دستور</span>
-                </div>
-
-                <div id="recipesGrid" class="recipe-cards-grid"></div>
-            </section>
-        </div>
-
-        <!-- VIEW 2: RECIPE DETAIL VIEW -->
-        <div id="detailView" class="view-page detail-view-wrapper hidden">
-            <header class="top-navbar">
-                <button type="button" id="backToHomeBtn" class="brand-title brand-home-btn" aria-label="بازگشت به صفحه اصلی" title="صفحه اصلی">
-                    <div class="brand-logo-box">
-                        <img src="./logo.webp" alt="لوگوی دیگ‌شف" class="brand-logo-img">
-                    </div>
-                    <span>دیگـشِفــ</span>
-                </button>
-
-                <div class="nav-actions">
-                    <button type="button" id="wakeLockBtn" class="wake-lock-btn" aria-label="روشن ماندن صفحه" title="روشن ماندن صفحه">
-                        <span class="wake-dot"></span>
-                        <svg class="wake-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                            <line x1="8" y1="21" x2="16" y2="21"/>
-                            <line x1="12" y1="17" x2="12" y2="21"/>
-                        </svg>
-                        <span id="wakeLockText">روشن ماندن صفحه</span>
-                    </button>
-
-                    <button type="button" id="detailThemeToggleBtn" class="icon-btn" aria-label="تغییر تم">
-                        <svg class="theme-icon-svg" viewBox="0 0 24 24">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                        </svg>
-                    </button>
-                </div>
-            </header>
-
-            <section class="hero-section">
-                <div class="dish-image-wrapper">
-                    <img id="dishImage" class="dish-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="تصویر غذا">
-                    <span id="difficultyBadge" class="difficulty-badge"></span>
-                    <button type="button" id="detailBookmarkBtn" class="detail-bookmark-fab" aria-label="ذخیره دستور">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                        </svg>
-                    </button>
-                </div>
-
-                <h1 id="recipeTitle" class="recipe-title"></h1>
-                <p id="recipeSubtitle" class="recipe-subtitle"></p>
-
-                <div class="meta-grid">
-                    <div class="meta-item">
-                        <span class="meta-label">آماده‌سازی</span>
-                        <span id="prepTime" class="meta-value"></span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">زمان پخت</span>
-                        <span id="cookTime" class="meta-value"></span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">کالری</span>
-                        <span id="caloriesMeta" class="meta-value"></span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">مراحل</span>
-                        <span id="totalStepsMeta" class="meta-value"></span>
-                    </div>
-                </div>
-            </section>
-
-            <section class="content-section">
-                <div class="section-header">
-                    <h2 class="section-title">مواد لازم</h2>
-                </div>
-
-                <div class="servings-bar">
-                    <span class="servings-label">تعداد نفرات:</span>
-                    <div class="servings-controls">
-                        <button type="button" id="decreaseServingsBtn" class="qty-btn" aria-label="کاهش نفرات">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <line x1="5" y1="12" x2="19" y2="12"/>
-                            </svg>
-                        </button>
-                        <span id="servingsDisplay" class="servings-count">۴ نفر</span>
-                        <button type="button" id="increaseServingsBtn" class="qty-btn" aria-label="افزایش نفرات">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <line x1="12" y1="5" x2="12" y2="19"/>
-                                <line x1="5" y1="12" x2="19" y2="12"/>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-
-                <div id="ingredientsList" class="ingredients-card"></div>
-            </section>
-
-            <section class="content-section">
-                <div class="section-header">
-                    <h2 class="section-title">مراحل پخت قدم به قدم</h2>
-                </div>
-                <div id="stepsVerticalList" class="steps-list"></div>
-            </section>
-
-            <div class="bottom-cta-bar">
-                <button type="button" id="openCookModeBtn" class="start-cook-btn">
-                    <span class="start-cook-main">
-                        <span class="start-cook-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
-                                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
-                            </svg>
-                        </span>
-                        <span>شروع آشپزی صوتی</span>
-                    </span>
-                    <span id="cookBtnStepsBadge" class="start-cook-badge"></span>
-                </button>
-                <img src="./digchef-character.webp" alt="" class="start-cook-chef" aria-hidden="true">
-            </div>
-        </div>
-
-        <!-- FULL-SCREEN COOK MODE OVERLAY -->
-        <div id="cookModeOverlay" class="cook-mode-overlay" aria-hidden="true">
-            <div class="cook-top-bar">
-                <div id="storySegments" class="story-segments"></div>
-
-                <div class="cook-header-controls">
-                    <div class="cook-header-right">
-                        <button type="button" id="closeCookModeBtn" class="close-cook-btn" aria-label="بستن حالت آشپزی">
-                            <svg viewBox="0 0 24 24">
+                        <input type="text" id="searchInput" class="search-input" placeholder="جستجوی نام غذا یا مواد اولیه (مثلاً: مرغ، قارچ)..." aria-label="جستجوی نام غذا یا مواد اولیه">
+                        <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="پاک کردن جستجو">
+                            <svg viewBox="0 0 24 24" style="width:15px;height:15px;" aria-hidden="true">
                                 <line x1="18" y1="6" x2="6" y2="18"/>
                                 <line x1="6" y1="6" x2="18" y2="18"/>
                             </svg>
                         </button>
-
-                        <button type="button" id="openDrawerBtn" class="peek-ingredients-btn">
-                            <svg viewBox="0 0 24 24" style="width:16px;height:16px;">
-                                <line x1="8" y1="6" x2="21" y2="6"/>
-                                <line x1="8" y1="12" x2="21" y2="12"/>
-                                <line x1="8" y1="18" x2="21" y2="18"/>
-                                <line x1="3" y1="6" x2="3.01" y2="6"/>
-                                <line x1="3" y1="12" x2="3.01" y2="12"/>
-                                <line x1="3" y1="18" x2="3.01" y2="18"/>
-                            </svg>
-                            <span>مواد لازم</span>
-                        </button>
                     </div>
+                </div>
 
-                    <span id="cookStepCounter" class="cook-step-counter">مرحله ۱</span>
+                <nav id="categoryPillsContainer" class="categories-scroll" aria-label="دسته‌بندی دستور پخت‌ها">
+                    <button type="button" class="category-pill active" data-cat="همه">همه</button>
+<button type="button" class="category-pill" data-cat="stew">خورشت</button>
+<button type="button" class="category-pill" data-cat="rice">پلو</button>
+<button type="button" class="category-pill" data-cat="kebab">کباب</button>
+<button type="button" class="category-pill" data-cat="patties-cutlets">کوکو و کتلت</button>
+<button type="button" class="category-pill" data-cat="soup-ash">آش و سوپ</button>
+<button type="button" class="category-pill" data-cat="appetizer">پیش‌غذا</button>
+<button type="button" class="category-pill" data-cat="salad-pickle">سالاد و ترشی</button>
+<button type="button" class="category-pill" data-cat="bread">نان</button>
+<button type="button" class="category-pill" data-cat="dessert-sweet">دسر و شیرینی</button>
+<button type="button" class="category-pill" data-cat="breakfast">صبحانه</button>
+<button type="button" class="category-pill" data-cat="drink">نوشیدنی</button>
+                </nav>
+
+                <section id="featuredSection" class="featured-section">
+                    <div id="featuredCardContainer">
+                        
+        <div class="featured-slider-wrapper">
+            <div class="featured-slider-track" id="featuredSliderTrack">
+                
+        <a href="./recipes/nostalgic-60s-bulky-bread/" class="featured-card" data-open-recipe="12" style="text-decoration:none;">
+            <img class="featured-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/nostalgic-60s-bulky-bread.webp" alt="نان بولکی نوستالژیک دهه ۶۰" fetchpriority="high" decoding="async" width="800" height="450">
+            <div class="featured-gradient">
+                <div class="featured-top-badges">
+                    <span class="chef-badge">
+                        <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>
+                        </svg>
+                        پیشنهاد سرآشپز
+                    </span>
+                    <span class="audio-tag-pill">
+                        <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                            <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+                        </svg>
+                        گام‌به‌گام صوتی
+                    </span>
+                </div>
+                <div class="featured-info">
+                    <h2>نان بولکی نوستالژیک دهه ۶۰</h2>
+                    <div class="featured-meta">
+                        <span>⏱ پخت: ۱۰ دقیقه</span>
+                        <span>•</span>
+                        <span>🔥 سختی: متوسط</span>
+                        <span>•</span>
+                        <span>🎙 ۷ مرحله صوتی</span>
+                    </div>
                 </div>
             </div>
+        </a>
+        <a href="./recipes/oven-baked-kofta-skewers-with-potatoes/" class="featured-card" data-open-recipe="10" style="text-decoration:none;">
+            <img class="featured-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/oven-baked-kofta-skewers-with-potatoes.webp" alt="کباب کوفته سیخی با سیب‌زمینی در فر" loading="lazy" decoding="async" width="800" height="450">
+            <div class="featured-gradient">
+                <div class="featured-top-badges">
+                    <span class="chef-badge">
+                        <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>
+                        </svg>
+                        پیشنهاد سرآشپز
+                    </span>
+                    <span class="audio-tag-pill">
+                        <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                            <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+                        </svg>
+                        گام‌به‌گام صوتی
+                    </span>
+                </div>
+                <div class="featured-info">
+                    <h2>کباب کوفته سیخی با سیب‌زمینی در فر</h2>
+                    <div class="featured-meta">
+                        <span>⏱ پخت: ۴۰ دقیقه</span>
+                        <span>•</span>
+                        <span>🔥 سختی: آسان</span>
+                        <span>•</span>
+                        <span>🎙 ۵ مرحله صوتی</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+            </div>
+            <div class="featured-slider-dots"><button type="button" class="slider-dot active" data-dot-idx="0" aria-label="اسلاید ۱"></button><button type="button" class="slider-dot" data-dot-idx="1" aria-label="اسلاید ۲"></button></div>
+        </div>
+                    </div>
+                </section>
 
-            <div id="cookCardStage" class="cook-card-stage">
-                <div id="cookStepCard" class="cook-step-card">
-                    <div>
-                        <div class="cook-card-top">
-                            <div class="step-title-group">
-                                <span id="cookCardStepNum" class="step-num-circle">۱</span>
-                                <span id="cookCardTitle" class="cook-card-title"></span>
-                            </div>
+                <section class="recipes-list-section">
+                    <div class="list-header-row">
+                        <h1 id="listSectionTitle" class="section-title">همه دستور پخت‌ها</h1>
+                        <span id="recipesCountLabel" class="list-count-text">۲۳ دستور</span>
+                    </div>
+
+                    <div id="recipesGrid" class="recipe-cards-grid">
+                        
+            <article class="home-recipe-card" data-recipe-id="29">
+                <a href="./recipes/banana-oat-egg-pancake/" class="card-thumb-link" aria-label="پنکیک موز و جو دوسر بدون آرد">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/banana-oat-egg-pancake.webp" alt="پنکیک موز و جو دوسر بدون آرد" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">صبحانه</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۶ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="29" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/banana-oat-egg-pancake/" class="card-title-link">پنکیک موز و جو دوسر بدون آرد</a></h2>
+                    <p class="card-subtitle">طرز تهیه پنکیک موز و جو دوسر بدون آرد به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
                         </div>
-                        <p id="cookInstructionText" class="cook-instruction-text"></p>
-                    </div>
-
-                    <div class="swipe-hint-bar">
-                        <button type="button" id="cardPrevBtn" class="nav-step-inline-btn">
-                            <svg viewBox="0 0 24 24" style="width:16px;height:16px;">
-                                <polyline points="15 18 9 12 15 6"/>
-                            </svg>
-                            <span>مرحله قبل</span>
-                        </button>
-                        <span>ورق بزنید</span>
-                        <button type="button" id="cardNextBtn" class="nav-step-inline-btn">
-                            <span>مرحله بعد</span>
-                            <svg viewBox="0 0 24 24" style="width:16px;height:16px;">
-                                <polyline points="9 18 15 12 9 6"/>
-                            </svg>
-                        </button>
+                        <a href="./recipes/banana-oat-egg-pancake/" class="card-seo-link">مشاهده دستور ←</a>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <div class="cook-audio-player">
-                <div class="player-status-row">
-                    <span id="playerStatusLabel">آماده پخش صوت مرحله</span>
-                    <span id="playerTimeDisplay" class="time-display">۰۰:۰۰ / ۰۰:۰۰</span>
+            <article class="home-recipe-card" data-recipe-id="28">
+                <a href="./recipes/sugar-free-pumpkin-cubes/" class="card-thumb-link" aria-label="حبه کدوحلوایی بدون شکر">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/sugar-free-pumpkin-cubes.webp" alt="حبه کدوحلوایی بدون شکر" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="28" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/sugar-free-pumpkin-cubes/" class="card-title-link">حبه کدوحلوایی بدون شکر</a></h2>
+                    <p class="card-subtitle">طرز تهیه حبه کدوحلوایی بدون شکر به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۸۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/sugar-free-pumpkin-cubes/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
                 </div>
+            </article>
 
-                <div class="scrubber-container">
-                    <input type="range" id="audioScrubber" class="audio-scrubber" min="0" max="100" value="0">
+            <article class="home-recipe-card" data-recipe-id="27">
+                <a href="./recipes/homemade-no-oven-pirozhki/" class="card-thumb-link" aria-label="پیراشکی خانگی بدون فِر">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/homemade-no-oven-pirozhki.webp" alt="پیراشکی خانگی بدون فِر" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="27" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/homemade-no-oven-pirozhki/" class="card-title-link">پیراشکی خانگی بدون فِر</a></h2>
+                    <p class="card-subtitle">طرز تهیه پیراشکی خانگی بدون فِر به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/homemade-no-oven-pirozhki/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
                 </div>
+            </article>
 
-                <div class="player-controls-row">
-                    <button type="button" id="playerPrevBtn" class="player-nav-btn">
-                        <svg viewBox="0 0 24 24">
-                            <polygon points="19 20 9 12 19 4 19 20"/>
-                            <line x1="5" y1="19" x2="5" y2="5"/>
-                        </svg>
-                        <span>قبلی</span>
-                    </button>
-
-                    <button type="button" id="playerPlayPauseBtn" class="player-main-play-btn" aria-label="پخش یا توقف">
-                        <svg id="playerPlayIcon" viewBox="0 0 24 24">
-                            <polygon points="5 3 19 12 5 21 5 3"/>
-                        </svg>
-                    </button>
-
-                    <button type="button" id="playerNextBtn" class="player-nav-btn">
-                        <svg viewBox="0 0 24 24">
-                            <polygon points="5 4 15 12 5 20 5 4"/>
-                            <line x1="19" y1="5" x2="19" y2="19"/>
-                        </svg>
-                        <span>بعدی</span>
-                    </button>
+            <article class="home-recipe-card" data-recipe-id="26">
+                <a href="./recipes/milk-boiled-cheesy-potato-patties/" class="card-thumb-link" aria-label="سیب زمینی پنیری پخته شده در شیر">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/milk-boiled-cheesy-potato-patties.webp" alt="سیب زمینی پنیری پخته شده در شیر" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">کوکو و کتلت</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="26" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/milk-boiled-cheesy-potato-patties/" class="card-title-link">سیب زمینی پنیری پخته شده در شیر</a></h2>
+                    <p class="card-subtitle">طرز تهیه سیب زمینی پنیری پخته شده در شیر به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۳۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/milk-boiled-cheesy-potato-patties/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
                 </div>
-            </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="25">
+                <a href="./recipes/no-oven-oil-pan-bread/" class="card-thumb-link" aria-label="نان روغنی بدون فِر (نان تابه‌ای)">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/no-oven-oil-pan-bread.webp" alt="نان روغنی بدون فِر (نان تابه‌ای)" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="25" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/no-oven-oil-pan-bread/" class="card-title-link">نان روغنی بدون فِر (نان تابه‌ای)</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان روغنی بدون فِر (نان تابه‌ای) به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/no-oven-oil-pan-bread/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="24">
+                <a href="./recipes/healthy-chickpea-tahini-snack/" class="card-thumb-link" aria-label="شیرینی نخودچی رژیمی با ارده و شیره انگور">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/healthy-chickpea-tahini-snack.webp" alt="شیرینی نخودچی رژیمی با ارده و شیره انگور" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="24" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/healthy-chickpea-tahini-snack/" class="card-title-link">شیرینی نخودچی رژیمی با ارده و شیره انگور</a></h2>
+                    <p class="card-subtitle">طرز تهیه شیرینی نخودچی رژیمی با ارده و شیره انگور به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/healthy-chickpea-tahini-snack/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="23">
+                <a href="./recipes/reshteh-polo-with-chicken/" class="card-thumb-link" aria-label="رشته پلو با مرغ، کشمش و زرشک">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/reshteh-polo-with-chicken.webp" alt="رشته پلو با مرغ، کشمش و زرشک" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">پلو</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۶ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="23" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/reshteh-polo-with-chicken/" class="card-title-link">رشته پلو با مرغ، کشمش و زرشک</a></h2>
+                    <p class="card-subtitle">طرز تهیه رشته پلو با مرغ، کشمش و زرشک به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۷۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/reshteh-polo-with-chicken/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="22">
+                <a href="./recipes/vanilla-cream-coconut-rolls/" class="card-thumb-link" aria-label="نان رولی با کرم وانیلی و نارگیل">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/vanilla-cream-coconut-rolls.webp" alt="نان رولی با کرم وانیلی و نارگیل" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۹ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="22" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/vanilla-cream-coconut-rolls/" class="card-title-link">نان رولی با کرم وانیلی و نارگیل</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان رولی با کرم وانیلی و نارگیل به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۳۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/vanilla-cream-coconut-rolls/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="21">
+                <a href="./recipes/ultra-fluffy-shirmal-bread/" class="card-thumb-link" aria-label="نان شیرمال فوق پنبه‌ای">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/ultra-fluffy-shirmal-bread.webp" alt="نان شیرمال فوق پنبه‌ای" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۸ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="21" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/ultra-fluffy-shirmal-bread/" class="card-title-link">نان شیرمال فوق پنبه‌ای</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان شیرمال فوق پنبه‌ای به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/ultra-fluffy-shirmal-bread/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="20">
+                <a href="./recipes/pizza-strudel/" class="card-thumb-link" aria-label="اشترودل پیتزایی">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/pizza-strudel.webp" alt="اشترودل پیتزایی" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="20" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/pizza-strudel/" class="card-title-link">اشترودل پیتزایی</a></h2>
+                    <p class="card-subtitle">طرز تهیه اشترودل پیتزایی به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۲۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/pizza-strudel/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="19">
+                <a href="./recipes/bakery-style-date-kolucheh/" class="card-thumb-link" aria-label="کلوچه خرمایی به روش کارگاه‌های قنادی">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/bakery-style-date-kolucheh.webp" alt="کلوچه خرمایی به روش کارگاه‌های قنادی" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۶ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="19" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/bakery-style-date-kolucheh/" class="card-title-link">کلوچه خرمایی به روش کارگاه‌های قنادی</a></h2>
+                    <p class="card-subtitle">طرز تهیه کلوچه خرمایی به روش کارگاه‌های قنادی به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۳ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/bakery-style-date-kolucheh/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="18">
+                <a href="./recipes/simple-quick-ginger-pastry/" class="card-thumb-link" aria-label="شیرینی زنجبیلی ساده و سریع">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/simple-quick-ginger-pastry.webp" alt="شیرینی زنجبیلی ساده و سریع" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۱۰ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="18" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/simple-quick-ginger-pastry/" class="card-title-link">شیرینی زنجبیلی ساده و سریع</a></h2>
+                    <p class="card-subtitle">طرز تهیه شیرینی زنجبیلی ساده و سریع به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۷ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/simple-quick-ginger-pastry/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="16">
+                <a href="./recipes/spinach-lentil-soup/" class="card-thumb-link" aria-label="عدسی با اسفناج یونانی">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/spinach-lentil-soup.webp" alt="عدسی با اسفناج یونانی" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">آش و سوپ</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="16" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/spinach-lentil-soup/" class="card-title-link">عدسی با اسفناج یونانی</a></h2>
+                    <p class="card-subtitle">طرز تهیه عدسی با اسفناج یونانی به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۷۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/spinach-lentil-soup/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="15">
+                <a href="./recipes/pumpkin-baklava-dessert/" class="card-thumb-link" aria-label="دسر باقلوایی کدو حلوایی">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/pumpkin-baklava-dessert.webp" alt="دسر باقلوایی کدو حلوایی" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="15" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/pumpkin-baklava-dessert/" class="card-title-link">دسر باقلوایی کدو حلوایی</a></h2>
+                    <p class="card-subtitle">طرز تهیه دسر باقلوایی کدو حلوایی به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۳۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/pumpkin-baklava-dessert/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="14">
+                <a href="./recipes/flourless-banana-oat-pancake/" class="card-thumb-link" aria-label="پنکیک موز و جو دوسر فوری بدون آرد">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/flourless-banana-oat-pancake.webp" alt="پنکیک موز و جو دوسر فوری بدون آرد" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">صبحانه</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="14" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/flourless-banana-oat-pancake/" class="card-title-link">پنکیک موز و جو دوسر فوری بدون آرد</a></h2>
+                    <p class="card-subtitle">طرز تهیه پنکیک موز و جو دوسر فوری بدون آرد به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/flourless-banana-oat-pancake/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="13">
+                <a href="./recipes/french-puff-pastry-cream-dessert/" class="card-thumb-link" aria-label="شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/french-puff-pastry-cream-dessert.webp" alt="شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="13" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/french-puff-pastry-cream-dessert/" class="card-title-link">شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای</a></h2>
+                    <p class="card-subtitle">طرز تهیه شیرینی ناپلئونی کرم‌دار فرانسوی با دمنوش میوه‌ای به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۲۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/french-puff-pastry-cream-dessert/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="12">
+                <a href="./recipes/nostalgic-60s-bulky-bread/" class="card-thumb-link" aria-label="نان بولکی نوستالژیک دهه ۶۰">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/nostalgic-60s-bulky-bread.webp" alt="نان بولکی نوستالژیک دهه ۶۰" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="12" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/nostalgic-60s-bulky-bread/" class="card-title-link">نان بولکی نوستالژیک دهه ۶۰</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان بولکی نوستالژیک دهه ۶۰ به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                متوسط
+                            </span>
+                        </div>
+                        <a href="./recipes/nostalgic-60s-bulky-bread/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="11">
+                <a href="./recipes/soft-milk-bread/" class="card-thumb-link" aria-label="نان شیرمال پنبه‌ای و خوشمزه">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/soft-milk-bread.webp" alt="نان شیرمال پنبه‌ای و خوشمزه" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">نان</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۷ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="11" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/soft-milk-bread/" class="card-title-link">نان شیرمال پنبه‌ای و خوشمزه</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان شیرمال پنبه‌ای و خوشمزه به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۲۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/soft-milk-bread/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="10">
+                <a href="./recipes/oven-baked-kofta-skewers-with-potatoes/" class="card-thumb-link" aria-label="کباب کوفته سیخی با سیب‌زمینی در فر">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/oven-baked-kofta-skewers-with-potatoes.webp" alt="کباب کوفته سیخی با سیب‌زمینی در فر" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">کباب</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="10" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/oven-baked-kofta-skewers-with-potatoes/" class="card-title-link">کباب کوفته سیخی با سیب‌زمینی در فر</a></h2>
+                    <p class="card-subtitle">طرز تهیه کباب کوفته سیخی با سیب‌زمینی در فر به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۴۰ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/oven-baked-kofta-skewers-with-potatoes/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="9">
+                <a href="./recipes/lentil-potato-omelette/" class="card-thumb-link" aria-label="املت عدس و سیب‌زمینی خوشمزه">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/lentil-potato-omelette.webp" alt="املت عدس و سیب‌زمینی خوشمزه" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">صبحانه</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="9" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/lentil-potato-omelette/" class="card-title-link">املت عدس و سیب‌زمینی خوشمزه</a></h2>
+                    <p class="card-subtitle">طرز تهیه املت عدس و سیب‌زمینی خوشمزه به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۴۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/lentil-potato-omelette/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="8">
+                <a href="./recipes/zanjan-tea-bread/" class="card-thumb-link" aria-label="نان چای زنجان">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/zanjan-tea-bread.webp" alt="نان چای زنجان" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۵ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="8" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/zanjan-tea-bread/" class="card-title-link">نان چای زنجان</a></h2>
+                    <p class="card-subtitle">طرز تهیه نان چای زنجان به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۲۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/zanjan-tea-bread/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="7">
+                <a href="./recipes/japanese-lemon-cake/" class="card-thumb-link" aria-label="کیک لیمویی ژاپنی لطیف و پف‌دار">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/japanese-lemon-cake.webp" alt="کیک لیمویی ژاپنی لطیف و پف‌دار" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۶ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="7" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/japanese-lemon-cake/" class="card-title-link">کیک لیمویی ژاپنی لطیف و پف‌دار</a></h2>
+                    <p class="card-subtitle">طرز تهیه کیک لیمویی ژاپنی لطیف و پف‌دار به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۴۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/japanese-lemon-cake/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="home-recipe-card" data-recipe-id="4">
+                <a href="./recipes/homemade-yazdi-cake/" class="card-thumb-link" aria-label="کیک یزدی خانگی بدون نیاز به جوش شیرین">
+                    <div class="card-thumb-wrapper">
+                        <img class="card-thumb-img" src="https://cdn.jsdelivr.net/gh/imSinac/digchef-media@main/images/homemade-yazdi-cake.webp" alt="کیک یزدی خانگی بدون نیاز به جوش شیرین" loading="lazy" decoding="async" width="800" height="450">
+                        <span class="card-category-badge">دسر و شیرینی</span>
+                        <span class="card-audio-badge">
+                            <svg viewBox="0 0 24 24" style="width:14px;height:14px;" aria-hidden="true">
+                                <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/>
+                            </svg>
+                            راهنمای صوتی (۸ گام)
+                        </span>
+                    </div>
+                </a>
+                <button type="button" class="card-bookmark-btn" data-bookmark-id="4" aria-label="افزودن به علاقه‌مندی‌ها">
+                    <svg viewBox="0 0 24 24" style="width:18px;height:18px;" aria-hidden="true">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </button>
+                <div class="card-body">
+                    <h2 class="card-title"><a href="./recipes/homemade-yazdi-cake/" class="card-title-link">کیک یزدی خانگی بدون نیاز به جوش شیرین</a></h2>
+                    <p class="card-subtitle">طرز تهیه کیک یزدی خانگی بدون نیاز به جوش شیرین به صورت قدم به قدم و صوتی</p>
+                    <div class="card-footer-meta">
+                        <div class="card-meta-group">
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                پخت: ۱۵ دقیقه
+                            </span>
+                            <span class="meta-pill-inline">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 20V10"/>
+                                    <path d="M18 20V4"/>
+                                    <path d="M6 20v-4"/>
+                                </svg>
+                                آسان
+                            </span>
+                        </div>
+                        <a href="./recipes/homemade-yazdi-cake/" class="card-seo-link">مشاهده دستور ←</a>
+                    </div>
+                </div>
+            </article>
+                    </div>
+                </section>
+            </main>
         </div>
-
-        <div id="ingredientsDrawerBackdrop" class="ingredients-drawer-backdrop">
-            <div class="ingredients-drawer">
-                <div class="drawer-header">
-                    <span class="drawer-title">چک‌لیست مواد لازم (<span id="drawerServingsCount">۴</span> نفر)</span>
-                    <button type="button" id="closeDrawerBtn" class="close-cook-btn" style="width:32px;height:32px;">
-                        <svg viewBox="0 0 24 24" style="width:18px;height:18px;">
-                            <line x1="18" y1="6" x2="6" y2="18"/>
-                            <line x1="6" y1="6" x2="18" y2="18"/>
-                        </svg>
-                    </button>
-                </div>
-                <div id="drawerIngredientsList" class="ingredients-card"></div>
-            </div>
-        </div>
-
     </div>
 
-    <script src="./data.js?v=422cf0bca8"></script>
-    <script src="./app.js?v=82c5550d4b" defer></script>
+    <script type="speculationrules">
+    {
+      "prefetch": [
+        {
+          "where": { "href_matches": "*/recipes/*" },
+          "eagerness": "moderate"
+        }
+      ]
+    }
+    </script>
+    <script>
+        window.__INDEX_URL__ = "./recipes-index.json?v=4c07171e05";
+        window.__ASSET_PREFIX__ = "./";
+    </script>
+    <script src="./app.js?v=34538995c9" defer></script>
 </body>
 </html>
